@@ -699,4 +699,5 @@ I am interested in opportunities involving software engineering, data analytics,
 ---
 
 *Building, learning, experimenting, and solving problems through technology.*
-
+AM ALWAS BYOIGREBFKJF
+g
